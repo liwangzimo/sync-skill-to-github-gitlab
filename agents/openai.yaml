@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "技能同步到github和gitlab"
+  short_description: "将本地技能仓库同步发布到 GitHub 和 GitLab"
+  default_prompt: "Use $sync-skill-to-github-gitlab to publish a local Codex skill repository to GitHub and GitLab."
